@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Yellow and Blue palette */
+  --bg-primary: #FFCE32;   /* yellow background */
+  --bg-elevated: #FFFFFF;  /* white cards */
+  --text-primary: #1f2937; /* dark text for readability */
+  --text-muted: #4b5563;   /* muted text */
+  --accent: #1D63FF;       /* prussian blue accents */
+  --accent-contrast: #FFFFFF;
+  --divider: rgba(31, 41, 55, 0.15);
+
+  /* Neobrutalism helpers */
+  --nb-border: #111827;         /* near-black for bold borders */
+  --nb-shadow: 6px 6px 0 var(--accent); /* offset accent shadow */
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-elevated);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-primary);
+}
